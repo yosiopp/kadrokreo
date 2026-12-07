@@ -36,20 +36,20 @@
   },
   "devDependencies": {
     "@types/node": "^24.19.2",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.2",
-    "oxlint": "^1.90.0",
-    "playwright-core": "^1.65.1",
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.96.0",
+    "playwright-core": "^1.65.2",
     "typescript": "~7.0.2",
-    "vite": "^8.3.6",
-    "vitest": "^5.1.1"
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
   },
   "bin": {
     "kdr": "./cli/kadrokreo.ts",
     "kadrokreo": "./cli/kadrokreo.ts"
   },
   "optionalDependencies": {
-    "@napi-rs/canvas": "1.1.0"
+    "@napi-rs/canvas": "1.2.1"
   }
 }
