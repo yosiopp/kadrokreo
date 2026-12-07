@@ -104,7 +104,7 @@ jobs:
       # ここから下は、起動したままの 2 つのコンテナを相手にした e2e。ci.yml の e2e は Vite の開発サーバーが相手なので、
       # nginx の配信の設定と CSP、本番のビルドだけで起きる退行はここでしか拾えない（CSP 違反はコンソールエラーになり、e2e が落ちる）。
       # Node・Chrome・書体の用意は ci.yml と同じ
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         if: matrix.e2e
         with:
           node-version: 24
